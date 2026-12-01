@@ -1,0 +1,5 @@
+LifeOS mobile development build
+Upload the CONTENTS of this folder to a GitHub repository. In Settings > Pages select Deploy from a branch, main, / (root). Open the published HTTPS URL on your phone. On iPhone use Safari Share > Add to Home Screen; on Android use Chrome menu > Install or Add to Home Screen.
+Local data is stored in the browser; export backups regularly. LiftLog has separate storage and backup. Original files are in original-liftlog; deployment aliases in liftlog preserve source bytes and provide the expected PNG asset.
+Cloud accounts and sync are NOT implemented; cloud-setup.sql is an optional untested database starting point only. No AI module. Recurrence fields, milestones and project status are record fields, not automated workflows. Offline caching is configured but not browser-verified.
+Testing: Node syntax checks passed for inline scripts and both service workers and exercise JS. All 11 original files byte-identical to uploads. Browser tests attempted twice but Chromium navigation blocked by environment policy. No actual device or GitHub deployment tested.
